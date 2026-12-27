@@ -13,6 +13,7 @@ Price estimation with confidence intervals · 24-governorate price forecasting �
 ![statsmodels](https://img.shields.io/badge/SARIMA-statsmodels-4B8BBE)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?logo=neo4j&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?logo=plotly&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 *Integrated Project (PI-DS 4DS5) · ESPRIT School of Engineering × Value · 2025–2026*
 
@@ -199,7 +200,7 @@ TuniEstate/
 ├── docs/                          # screenshots and figures
 ├── tests/                         # pytest suite (API, pages, legal data)
 ├── .github/workflows/ci.yml       # CI on Python 3.11–3.13
-├── Dockerfile · render.yaml · requirements.txt · .env.example
+├── Dockerfile · render.yaml · requirements.txt · .env.example · LICENSE
 ```
 
 ## Team
@@ -228,3 +229,8 @@ Supervised by **Wiem Zaouga** ([LinkedIn](https://tn.linkedin.com/in/wiem-zaouga
 Listings were collected from public pages for academic research only. The published
 dataset contains no titles, descriptions, URLs or contact details, and coordinates are
 rounded. If you are a rights holder and want data removed, please open an issue.
+
+## License
+
+[MIT](LICENSE) © 2026 The TuniEstate team. The listing data was collected for academic
+research; see [Data and ethics](#data-and-ethics).
