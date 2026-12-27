@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: tuniestate
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.backend.api.main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /health
+    envVars:
+      - key: OPENAI_API_KEY
+        sync: false
+      - key: PYTHONIOENCODING
+        value: utf-8

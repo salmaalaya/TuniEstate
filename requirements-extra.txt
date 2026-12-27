@@ -1,0 +1,15 @@
+# Optional modules — install only what you need
+-r requirements.txt
+
+# ml/price_pipeline.py, desktop/tuniestate_desktop.py
+matplotlib>=3.8
+
+# scraping/
+requests>=2.31
+beautifulsoup4>=4.12
+selenium>=4.20
+webdriver-manager>=4.0
+
+# legal/
+pypdf>=4.0
+neo4j>=5.20
